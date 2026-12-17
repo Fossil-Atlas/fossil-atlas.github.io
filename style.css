@@ -1,0 +1,57 @@
+/* Fossil Atlas website. Charcoal for text and Clay for links, from the app's brand colors. */
+:root {
+  color-scheme: light dark;
+  --background: #ffffff;
+  --text: #2c2c30;
+  --secondary: #5f5f66;
+  --link: #8c5a3c;
+  --line: #dcdce0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1c1c1e;
+    --text: #e5e5ea;
+    --secondary: #a9a9b2;
+    --link: #d9a98a;
+    --line: #3a3a3e;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 0 1.25rem;
+  background: var(--background);
+  color: var(--text);
+  font: 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+
+header, footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.25rem; }
+header { padding: 0.75rem 0; border-bottom: 1px solid var(--line); }
+footer { margin-top: 3rem; padding: 0.75rem 0 2rem; border-top: 1px solid var(--line); color: var(--secondary); font-size: 0.9375rem; }
+
+/* Tall enough to tap easily. */
+header a, footer a { display: inline-block; padding: 0.625rem 0; }
+header a { color: var(--text); text-decoration: none; }
+header .name { margin-right: auto; font-weight: 600; }
+header a:hover, header [aria-current] { text-decoration: underline; text-underline-offset: 0.25em; }
+
+h1 { margin: 2rem 0 0.5rem; font-size: 2rem; line-height: 1.2; }
+h2 { margin: 2.25rem 0 0.5rem; font-size: 1.3125rem; line-height: 1.3; }
+h3 { margin: 1.5rem 0 0.25rem; font-size: 1.0625rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.5rem; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+.note { color: var(--secondary); }
+.pages { padding: 0; list-style: none; }
+.pages li { margin: 0; padding: 0.375rem 0 0.75rem; border-bottom: 1px solid var(--line); }
+.pages a { display: inline-block; padding: 0.375rem 0 0; font-weight: 600; }
+.pages span { display: block; color: var(--secondary); }
