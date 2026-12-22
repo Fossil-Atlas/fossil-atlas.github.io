@@ -57,4 +57,9 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-ra
 .pages span { display: block; color: var(--secondary); }
 .button { display: inline-block; padding: 0.75rem 1.25rem; border-radius: 0.75rem; background: var(--text); color: var(--background); font-weight: 600; text-decoration: none; }
 .button:hover { opacity: 0.85; }
+/* Apple's badge, unmodified; clear space of at least a quarter of its height on every side. */
+.badge { margin: 1.5rem 0; }
+.badge a { display: inline-block; padding: 0.75rem 0; line-height: 0; }
+.badge img { display: block; height: 50px; width: auto; }
+.legal { flex-basis: 100%; padding-top: 0.5rem; font-size: 0.8125rem; }
 [hidden] { display: none !important; }

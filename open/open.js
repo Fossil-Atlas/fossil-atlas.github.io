@@ -1,10 +1,20 @@
 // The /open/ page for links shared from Fossil Atlas, for people without the app.
 // It only reads the link's own query; it sends nothing anywhere and stores nothing.
 
-// The App Store ID. Leave null until the app is live; then the App Store button shows instead of "coming soon".
-const APP_STORE_ID = null;
+// The App Store ID of Fossil Atlas (trackId from itunes.apple.com/lookup?bundleId=com.makaveli.fossilatlas).
+const APP_STORE_ID = 6849481872;
 
+// Runs from <head>, before Safari reads the Smart App Banner: its Open button passes this page's own link to the
+// app, which opens the shared site, fossil or place. Commas would end the value early, so they are escaped.
 (function () {
+  "use strict";
+  const banner = document.querySelector('meta[name="apple-itunes-app"]');
+  if (banner && window.location.protocol === "https:") {
+    banner.setAttribute("content", "app-id=" + APP_STORE_ID + ", app-argument=" + window.location.href.replace(/,/g, "%2C"));
+  }
+})();
+
+document.addEventListener("DOMContentLoaded", function () {
   "use strict";
 
   // The same limits as the app (DeepLink.swift).
@@ -57,9 +67,5 @@ const APP_STORE_ID = null;
     document.getElementById("maps").hidden = false;
   }
 
-  if (APP_STORE_ID !== null && /^[0-9]+$/.test(String(APP_STORE_ID))) {
-    document.getElementById("app-store-link").href = "https://apps.apple.com/app/id" + APP_STORE_ID;
-    document.getElementById("app-store").hidden = false;
-    document.getElementById("app-store-soon").hidden = true;
-  }
-})();
+  document.getElementById("app-store-link").href = "https://apps.apple.com/app/id" + APP_STORE_ID;
+});

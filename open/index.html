@@ -7,8 +7,10 @@
   <meta name="description" content="A fossil site, fossil or place shared from Fossil Atlas.">
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://fossil-atlas.github.io/open/">
+  <!-- open.js replaces app-argument with this page's own link, so the banner's Open button opens the shared item. -->
+  <meta name="apple-itunes-app" content="app-id=6849481872, app-argument=https://fossil-atlas.github.io/open/">
   <link rel="stylesheet" href="../style.css">
-  <script src="open.js" defer></script>
+  <script src="open.js"></script>
 </head>
 <body>
   <header>
@@ -22,8 +24,7 @@
     <h1 id="name">Shared from Fossil Atlas</h1>
     <p>Someone shared this with you from Fossil Atlas, a free iPhone app that shows where fossils have been recorded around the world.</p>
     <p id="maps" hidden><a class="button" id="maps-link" href="https://maps.apple.com/">Open in Apple Maps</a></p>
-    <p id="app-store-soon">Fossil Atlas is coming to the App Store.</p>
-    <p id="app-store" hidden><a class="button" id="app-store-link" href="https://apps.apple.com/">Download Fossil Atlas on the App Store</a></p>
+    <p class="badge"><a id="app-store-link" href="https://apps.apple.com/app/id6849481872"><img src="../images/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a></p>
     <p><a href="../index.html">About Fossil Atlas</a></p>
   </main>
   <footer>
