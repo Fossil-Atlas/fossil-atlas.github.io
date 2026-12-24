@@ -30,415 +30,415 @@
    "age": 0,
    "file": "step_000.json",
    "sourceAge": 0.0,
-   "bytes": 290679,
-   "gzipBytes": 86875,
-   "landPoints": 23492,
-   "shelfPoints": 16522
+   "bytes": 289844,
+   "gzipBytes": 86604,
+   "landPoints": 23485,
+   "shelfPoints": 16419
   },
   {
    "age": 5,
    "file": "step_005.json",
    "sourceAge": 5.0,
-   "bytes": 244834,
-   "gzipBytes": 68670,
-   "landPoints": 22216,
-   "shelfPoints": 11631
+   "bytes": 243772,
+   "gzipBytes": 68370,
+   "landPoints": 22109,
+   "shelfPoints": 11578
   },
   {
    "age": 10,
    "file": "step_010.json",
    "sourceAge": 10.0,
-   "bytes": 285444,
-   "gzipBytes": 90468,
-   "landPoints": 22893,
-   "shelfPoints": 16453
+   "bytes": 283200,
+   "gzipBytes": 89805,
+   "landPoints": 22708,
+   "shelfPoints": 16343
   },
   {
    "age": 15,
    "file": "step_015.json",
    "sourceAge": 15.0,
-   "bytes": 203269,
-   "gzipBytes": 58400,
-   "landPoints": 18166,
-   "shelfPoints": 9969
+   "bytes": 200702,
+   "gzipBytes": 57720,
+   "landPoints": 17954,
+   "shelfPoints": 9834
   },
   {
    "age": 20,
    "file": "step_020.json",
    "sourceAge": 20.0,
-   "bytes": 254194,
-   "gzipBytes": 74409,
-   "landPoints": 22031,
-   "shelfPoints": 13091
+   "bytes": 251657,
+   "gzipBytes": 73713,
+   "landPoints": 21886,
+   "shelfPoints": 12885
   },
   {
    "age": 25,
    "file": "step_025.json",
    "sourceAge": 25.0,
-   "bytes": 213465,
-   "gzipBytes": 59785,
-   "landPoints": 19469,
-   "shelfPoints": 10087
+   "bytes": 211029,
+   "gzipBytes": 59012,
+   "landPoints": 19275,
+   "shelfPoints": 9942
   },
   {
    "age": 30,
    "file": "step_030.json",
    "sourceAge": 30.0,
-   "bytes": 290186,
-   "gzipBytes": 90943,
-   "landPoints": 24202,
-   "shelfPoints": 15833
+   "bytes": 287998,
+   "gzipBytes": 90245,
+   "landPoints": 24053,
+   "shelfPoints": 15672
   },
   {
    "age": 35,
    "file": "step_035.json",
    "sourceAge": 35.0,
-   "bytes": 226313,
-   "gzipBytes": 64898,
-   "landPoints": 20162,
-   "shelfPoints": 11086
+   "bytes": 225879,
+   "gzipBytes": 64879,
+   "landPoints": 20161,
+   "shelfPoints": 11018
   },
   {
    "age": 40,
    "file": "step_040.json",
    "sourceAge": 40.0,
-   "bytes": 297352,
-   "gzipBytes": 90132,
-   "landPoints": 27072,
-   "shelfPoints": 13653
+   "bytes": 294238,
+   "gzipBytes": 89334,
+   "landPoints": 26776,
+   "shelfPoints": 13518
   },
   {
    "age": 45,
    "file": "step_045.json",
    "sourceAge": 45.0,
-   "bytes": 301090,
-   "gzipBytes": 86290,
-   "landPoints": 28598,
-   "shelfPoints": 12796
+   "bytes": 298995,
+   "gzipBytes": 85721,
+   "landPoints": 28400,
+   "shelfPoints": 12716
   },
   {
    "age": 50,
    "file": "step_050.json",
    "sourceAge": 50.0,
-   "bytes": 665207,
-   "gzipBytes": 190795,
-   "landPoints": 56620,
-   "shelfPoints": 35203
+   "bytes": 660972,
+   "gzipBytes": 189744,
+   "landPoints": 56229,
+   "shelfPoints": 35009
   },
   {
    "age": 55,
    "file": "step_055.json",
    "sourceAge": 55.0,
-   "bytes": 395859,
-   "gzipBytes": 112037,
-   "landPoints": 36972,
-   "shelfPoints": 17536
+   "bytes": 394097,
+   "gzipBytes": 111591,
+   "landPoints": 36871,
+   "shelfPoints": 17403
   },
   {
    "age": 60,
    "file": "step_060.json",
    "sourceAge": 60.0,
-   "bytes": 560967,
-   "gzipBytes": 162111,
-   "landPoints": 50530,
-   "shelfPoints": 26902
+   "bytes": 556818,
+   "gzipBytes": 161037,
+   "landPoints": 50171,
+   "shelfPoints": 26707
   },
   {
    "age": 65,
    "file": "step_065.json",
    "sourceAge": 65.0,
-   "bytes": 357214,
-   "gzipBytes": 99179,
-   "landPoints": 33737,
-   "shelfPoints": 15529
+   "bytes": 355100,
+   "gzipBytes": 98510,
+   "landPoints": 33563,
+   "shelfPoints": 15400
   },
   {
    "age": 70,
    "file": "step_070.json",
    "sourceAge": 70.0,
-   "bytes": 359350,
-   "gzipBytes": 106762,
-   "landPoints": 26389,
-   "shelfPoints": 23314
+   "bytes": 355351,
+   "gzipBytes": 105683,
+   "landPoints": 26084,
+   "shelfPoints": 23061
   },
   {
    "age": 75,
    "file": "step_075.json",
    "sourceAge": 75.0,
-   "bytes": 326517,
-   "gzipBytes": 88133,
-   "landPoints": 28003,
-   "shelfPoints": 16857
+   "bytes": 324888,
+   "gzipBytes": 87627,
+   "landPoints": 27863,
+   "shelfPoints": 16768
   },
   {
    "age": 80,
    "file": "step_080.json",
    "sourceAge": 80.0,
-   "bytes": 423091,
-   "gzipBytes": 123251,
-   "landPoints": 35253,
-   "shelfPoints": 23316
+   "bytes": 422487,
+   "gzipBytes": 123130,
+   "landPoints": 35267,
+   "shelfPoints": 23238
   },
   {
    "age": 85,
    "file": "step_085.json",
    "sourceAge": 85.0,
-   "bytes": 342274,
-   "gzipBytes": 89903,
-   "landPoints": 28299,
-   "shelfPoints": 18555
+   "bytes": 340473,
+   "gzipBytes": 89433,
+   "landPoints": 28118,
+   "shelfPoints": 18493
   },
   {
    "age": 90,
    "file": "step_090.json",
    "sourceAge": 90.0,
-   "bytes": 380214,
-   "gzipBytes": 104391,
-   "landPoints": 31153,
-   "shelfPoints": 21192
+   "bytes": 379398,
+   "gzipBytes": 104147,
+   "landPoints": 31077,
+   "shelfPoints": 21144
   },
   {
    "age": 95,
    "file": "step_095.json",
    "sourceAge": 95.0,
-   "bytes": 289307,
-   "gzipBytes": 77363,
-   "landPoints": 20073,
-   "shelfPoints": 19575
+   "bytes": 288233,
+   "gzipBytes": 77119,
+   "landPoints": 20041,
+   "shelfPoints": 19474
   },
   {
    "age": 100,
    "file": "step_100.json",
    "sourceAge": 100.0,
-   "bytes": 455156,
-   "gzipBytes": 109427,
-   "landPoints": 15388,
-   "shelfPoints": 47399
+   "bytes": 454377,
+   "gzipBytes": 109309,
+   "landPoints": 15379,
+   "shelfPoints": 47299
   },
   {
    "age": 105,
    "file": "step_105.json",
    "sourceAge": 105.0,
-   "bytes": 232862,
-   "gzipBytes": 64609,
-   "landPoints": 18796,
-   "shelfPoints": 13349
+   "bytes": 232199,
+   "gzipBytes": 64450,
+   "landPoints": 18730,
+   "shelfPoints": 13319
   },
   {
    "age": 110,
    "file": "step_110.json",
    "sourceAge": 110.0,
-   "bytes": 260675,
-   "gzipBytes": 74534,
-   "landPoints": 25605,
-   "shelfPoints": 10540
+   "bytes": 259808,
+   "gzipBytes": 74194,
+   "landPoints": 25492,
+   "shelfPoints": 10538
   },
   {
    "age": 115,
    "file": "step_115.json",
    "sourceAge": 115.0,
-   "bytes": 306906,
-   "gzipBytes": 82909,
-   "landPoints": 24122,
-   "shelfPoints": 18111
+   "bytes": 305853,
+   "gzipBytes": 82700,
+   "landPoints": 24049,
+   "shelfPoints": 18020
   },
   {
    "age": 120,
    "file": "step_120.json",
    "sourceAge": 120.0,
-   "bytes": 270065,
-   "gzipBytes": 78377,
-   "landPoints": 18808,
-   "shelfPoints": 18072
+   "bytes": 268057,
+   "gzipBytes": 77676,
+   "landPoints": 18693,
+   "shelfPoints": 17926
   },
   {
    "age": 125,
    "file": "step_125.json",
    "sourceAge": 125.0,
-   "bytes": 279570,
-   "gzipBytes": 75789,
-   "landPoints": 21141,
-   "shelfPoints": 17247
+   "bytes": 278480,
+   "gzipBytes": 75566,
+   "landPoints": 21061,
+   "shelfPoints": 17172
   },
   {
    "age": 130,
    "file": "step_130.json",
    "sourceAge": 130.0,
-   "bytes": 264426,
-   "gzipBytes": 75539,
-   "landPoints": 23113,
-   "shelfPoints": 13430
+   "bytes": 262998,
+   "gzipBytes": 75002,
+   "landPoints": 23053,
+   "shelfPoints": 13295
   },
   {
    "age": 135,
    "file": "step_135.json",
    "sourceAge": 135.0,
-   "bytes": 219408,
-   "gzipBytes": 57706,
-   "landPoints": 20655,
-   "shelfPoints": 9524
+   "bytes": 218516,
+   "gzipBytes": 57433,
+   "landPoints": 20588,
+   "shelfPoints": 9452
   },
   {
    "age": 140,
    "file": "step_140.json",
    "sourceAge": 140.0,
-   "bytes": 195681,
-   "gzipBytes": 56243,
-   "landPoints": 17832,
-   "shelfPoints": 9255
+   "bytes": 194812,
+   "gzipBytes": 55868,
+   "landPoints": 17774,
+   "shelfPoints": 9193
   },
   {
    "age": 145,
    "file": "step_145.json",
    "sourceAge": 145.0,
-   "bytes": 151037,
-   "gzipBytes": 41954,
-   "landPoints": 13040,
-   "shelfPoints": 7614
+   "bytes": 151029,
+   "gzipBytes": 41996,
+   "landPoints": 13037,
+   "shelfPoints": 7617
   },
   {
    "age": 150,
    "file": "step_150.json",
    "sourceAge": 150.0,
-   "bytes": 210513,
-   "gzipBytes": 60939,
-   "landPoints": 19784,
-   "shelfPoints": 8922
+   "bytes": 209765,
+   "gzipBytes": 60656,
+   "landPoints": 19720,
+   "shelfPoints": 8893
   },
   {
    "age": 155,
    "file": "step_155.json",
    "sourceAge": 155.0,
-   "bytes": 185836,
-   "gzipBytes": 50134,
-   "landPoints": 18136,
-   "shelfPoints": 7198
+   "bytes": 185597,
+   "gzipBytes": 50021,
+   "landPoints": 18126,
+   "shelfPoints": 7180
   },
   {
    "age": 160,
    "file": "step_160.json",
    "sourceAge": 160.0,
-   "bytes": 182881,
-   "gzipBytes": 54973,
-   "landPoints": 15984,
-   "shelfPoints": 9060
+   "bytes": 181820,
+   "gzipBytes": 54669,
+   "landPoints": 15878,
+   "shelfPoints": 9021
   },
   {
    "age": 165,
    "file": "step_165.json",
    "sourceAge": 165.0,
-   "bytes": 206764,
-   "gzipBytes": 54446,
-   "landPoints": 19293,
-   "shelfPoints": 9006
+   "bytes": 205632,
+   "gzipBytes": 54208,
+   "landPoints": 19167,
+   "shelfPoints": 8987
   },
   {
    "age": 170,
    "file": "step_170.json",
    "sourceAge": 170.0,
-   "bytes": 210285,
-   "gzipBytes": 58584,
-   "landPoints": 19521,
-   "shelfPoints": 9144
+   "bytes": 208299,
+   "gzipBytes": 58162,
+   "landPoints": 19256,
+   "shelfPoints": 9148
   },
   {
    "age": 175,
    "file": "step_175.json",
    "sourceAge": 175.0,
-   "bytes": 169411,
-   "gzipBytes": 44959,
-   "landPoints": 16120,
-   "shelfPoints": 7160
+   "bytes": 169150,
+   "gzipBytes": 44920,
+   "landPoints": 16077,
+   "shelfPoints": 7166
   },
   {
    "age": 180,
    "file": "step_180.json",
    "sourceAge": 180.0,
-   "bytes": 144363,
-   "gzipBytes": 41568,
-   "landPoints": 13628,
-   "shelfPoints": 6071
+   "bytes": 143998,
+   "gzipBytes": 41416,
+   "landPoints": 13590,
+   "shelfPoints": 6058
   },
   {
    "age": 185,
    "file": "step_185.json",
    "sourceAge": 185.0,
-   "bytes": 129835,
-   "gzipBytes": 34503,
-   "landPoints": 12653,
-   "shelfPoints": 5105
+   "bytes": 129019,
+   "gzipBytes": 34262,
+   "landPoints": 12578,
+   "shelfPoints": 5070
   },
   {
    "age": 190,
    "file": "step_190.json",
    "sourceAge": 190.0,
-   "bytes": 156234,
-   "gzipBytes": 41686,
-   "landPoints": 16582,
-   "shelfPoints": 4753
+   "bytes": 154400,
+   "gzipBytes": 41228,
+   "landPoints": 16376,
+   "shelfPoints": 4723
   },
   {
    "age": 195,
    "file": "step_195.json",
    "sourceAge": 195.0,
-   "bytes": 153329,
-   "gzipBytes": 37658,
-   "landPoints": 16975,
-   "shelfPoints": 3897
+   "bytes": 151058,
+   "gzipBytes": 37210,
+   "landPoints": 16682,
+   "shelfPoints": 3881
   },
   {
    "age": 200,
    "file": "step_200.json",
    "sourceAge": 200.0,
-   "bytes": 93503,
-   "gzipBytes": 28102,
-   "landPoints": 9321,
-   "shelfPoints": 3341
+   "bytes": 92862,
+   "gzipBytes": 27892,
+   "landPoints": 9264,
+   "shelfPoints": 3313
   },
   {
    "age": 205,
    "file": "step_205.json",
    "sourceAge": 205.0,
-   "bytes": 100817,
-   "gzipBytes": 28362,
-   "landPoints": 10510,
-   "shelfPoints": 3246
+   "bytes": 100519,
+   "gzipBytes": 28225,
+   "landPoints": 10484,
+   "shelfPoints": 3228
   },
   {
    "age": 210,
    "file": "step_210.json",
    "sourceAge": 210.0,
-   "bytes": 111358,
-   "gzipBytes": 29600,
-   "landPoints": 12070,
-   "shelfPoints": 3111
+   "bytes": 111069,
+   "gzipBytes": 29551,
+   "landPoints": 12030,
+   "shelfPoints": 3113
   },
   {
    "age": 215,
    "file": "step_215.json",
    "sourceAge": 215.0,
-   "bytes": 126257,
-   "gzipBytes": 33367,
-   "landPoints": 14209,
-   "shelfPoints": 3042
+   "bytes": 125749,
+   "gzipBytes": 33268,
+   "landPoints": 14133,
+   "shelfPoints": 3043
   },
   {
    "age": 220,
    "file": "step_220.json",
    "sourceAge": 220.0,
-   "bytes": 111566,
-   "gzipBytes": 31870,
-   "landPoints": 11755,
-   "shelfPoints": 3443
+   "bytes": 111451,
+   "gzipBytes": 31867,
+   "landPoints": 11727,
+   "shelfPoints": 3454
   },
   {
    "age": 225,
    "file": "step_225.json",
    "sourceAge": 225.0,
-   "bytes": 111362,
-   "gzipBytes": 29259,
-   "landPoints": 11719,
-   "shelfPoints": 3447
+   "bytes": 111101,
+   "gzipBytes": 29195,
+   "landPoints": 11700,
+   "shelfPoints": 3431
   },
   {
    "age": 230,
@@ -453,559 +453,559 @@
    "age": 235,
    "file": "step_235.json",
    "sourceAge": 235.0,
-   "bytes": 83440,
-   "gzipBytes": 19654,
-   "landPoints": 9913,
-   "shelfPoints": 1532
+   "bytes": 83397,
+   "gzipBytes": 19650,
+   "landPoints": 9901,
+   "shelfPoints": 1537
   },
   {
    "age": 240,
    "file": "step_240.json",
    "sourceAge": 240.0,
-   "bytes": 76216,
-   "gzipBytes": 18952,
-   "landPoints": 9252,
-   "shelfPoints": 1297
+   "bytes": 75895,
+   "gzipBytes": 18869,
+   "landPoints": 9209,
+   "shelfPoints": 1294
   },
   {
    "age": 245,
    "file": "step_245.json",
    "sourceAge": 245.0,
-   "bytes": 90016,
-   "gzipBytes": 19737,
-   "landPoints": 11220,
-   "shelfPoints": 1298
+   "bytes": 89508,
+   "gzipBytes": 19617,
+   "landPoints": 11145,
+   "shelfPoints": 1304
   },
   {
    "age": 250,
    "file": "step_250.json",
    "sourceAge": 250.0,
-   "bytes": 93795,
-   "gzipBytes": 20312,
-   "landPoints": 11895,
+   "bytes": 93443,
+   "gzipBytes": 20228,
+   "landPoints": 11848,
    "shelfPoints": 1115
   },
   {
    "age": 255,
    "file": "step_255.json",
    "sourceAge": 255.0,
-   "bytes": 106395,
-   "gzipBytes": 23859,
-   "landPoints": 13489,
-   "shelfPoints": 1337
+   "bytes": 106167,
+   "gzipBytes": 23809,
+   "landPoints": 13456,
+   "shelfPoints": 1348
   },
   {
    "age": 260,
    "file": "step_260.json",
    "sourceAge": 260.0,
-   "bytes": 102156,
-   "gzipBytes": 23347,
-   "landPoints": 10969,
-   "shelfPoints": 3497
+   "bytes": 102126,
+   "gzipBytes": 23381,
+   "landPoints": 10967,
+   "shelfPoints": 3493
   },
   {
    "age": 265,
    "file": "step_265.json",
    "sourceAge": 265.0,
-   "bytes": 123457,
-   "gzipBytes": 27688,
-   "landPoints": 10521,
-   "shelfPoints": 6910
+   "bytes": 123476,
+   "gzipBytes": 27697,
+   "landPoints": 10525,
+   "shelfPoints": 6908
   },
   {
    "age": 270,
    "file": "step_270.json",
    "sourceAge": 270.0,
-   "bytes": 142238,
-   "gzipBytes": 31414,
-   "landPoints": 10860,
-   "shelfPoints": 8943
+   "bytes": 142213,
+   "gzipBytes": 31407,
+   "landPoints": 10855,
+   "shelfPoints": 8944
   },
   {
    "age": 275,
    "file": "step_275.json",
    "sourceAge": 275.0,
-   "bytes": 147765,
-   "gzipBytes": 33465,
-   "landPoints": 12038,
-   "shelfPoints": 8482
+   "bytes": 147742,
+   "gzipBytes": 33453,
+   "landPoints": 12040,
+   "shelfPoints": 8477
   },
   {
    "age": 280,
    "file": "step_280.json",
    "sourceAge": 280.0,
-   "bytes": 111242,
-   "gzipBytes": 25313,
-   "landPoints": 8117,
-   "shelfPoints": 7764
+   "bytes": 111282,
+   "gzipBytes": 25351,
+   "landPoints": 8123,
+   "shelfPoints": 7763
   },
   {
    "age": 285,
    "file": "step_285.json",
    "sourceAge": 285.0,
-   "bytes": 117358,
-   "gzipBytes": 26628,
-   "landPoints": 10235,
-   "shelfPoints": 6265
+   "bytes": 117369,
+   "gzipBytes": 26658,
+   "landPoints": 10241,
+   "shelfPoints": 6259
   },
   {
    "age": 290,
    "file": "step_290.json",
    "sourceAge": 290.0,
-   "bytes": 96785,
-   "gzipBytes": 20876,
-   "landPoints": 8743,
-   "shelfPoints": 5004
+   "bytes": 96779,
+   "gzipBytes": 20885,
+   "landPoints": 8745,
+   "shelfPoints": 5001
   },
   {
    "age": 295,
    "file": "step_295.json",
    "sourceAge": 295.0,
-   "bytes": 81899,
-   "gzipBytes": 17708,
-   "landPoints": 7466,
-   "shelfPoints": 4225
+   "bytes": 82043,
+   "gzipBytes": 17763,
+   "landPoints": 7479,
+   "shelfPoints": 4233
   },
   {
    "age": 300,
    "file": "step_300.json",
    "sourceAge": 300.0,
-   "bytes": 22994,
-   "gzipBytes": 6208,
-   "landPoints": 2034,
-   "shelfPoints": 1089
+   "bytes": 23166,
+   "gzipBytes": 6299,
+   "landPoints": 2049,
+   "shelfPoints": 1097
   },
   {
    "age": 305,
    "file": "step_305.json",
    "sourceAge": 305.0,
-   "bytes": 84425,
-   "gzipBytes": 18336,
-   "landPoints": 6444,
-   "shelfPoints": 5486
+   "bytes": 84172,
+   "gzipBytes": 18292,
+   "landPoints": 6432,
+   "shelfPoints": 5459
   },
   {
    "age": 310,
    "file": "step_310.json",
    "sourceAge": 310.0,
-   "bytes": 93385,
-   "gzipBytes": 20718,
-   "landPoints": 7676,
-   "shelfPoints": 5447
+   "bytes": 93165,
+   "gzipBytes": 20717,
+   "landPoints": 7669,
+   "shelfPoints": 5419
   },
   {
    "age": 315,
    "file": "step_315.json",
    "sourceAge": 315.0,
-   "bytes": 93603,
-   "gzipBytes": 20456,
-   "landPoints": 8464,
-   "shelfPoints": 5000
+   "bytes": 93395,
+   "gzipBytes": 20467,
+   "landPoints": 8461,
+   "shelfPoints": 4969
   },
   {
    "age": 320,
    "file": "step_320.json",
    "sourceAge": 320.0,
-   "bytes": 56398,
-   "gzipBytes": 11703,
-   "landPoints": 5202,
-   "shelfPoints": 3195
+   "bytes": 56297,
+   "gzipBytes": 11754,
+   "landPoints": 5205,
+   "shelfPoints": 3174
   },
   {
    "age": 325,
    "file": "step_325.json",
    "sourceAge": 325.0,
-   "bytes": 93376,
-   "gzipBytes": 20560,
-   "landPoints": 8011,
-   "shelfPoints": 5534
+   "bytes": 93276,
+   "gzipBytes": 20587,
+   "landPoints": 7993,
+   "shelfPoints": 5533
   },
   {
    "age": 330,
    "file": "step_330.json",
    "sourceAge": 330.0,
-   "bytes": 98051,
-   "gzipBytes": 21283,
-   "landPoints": 8733,
-   "shelfPoints": 5516
+   "bytes": 97781,
+   "gzipBytes": 21203,
+   "landPoints": 8714,
+   "shelfPoints": 5490
   },
   {
    "age": 335,
    "file": "step_335.json",
    "sourceAge": 335.0,
-   "bytes": 88960,
-   "gzipBytes": 20149,
-   "landPoints": 7740,
-   "shelfPoints": 5183
+   "bytes": 88410,
+   "gzipBytes": 19959,
+   "landPoints": 7696,
+   "shelfPoints": 5144
   },
   {
    "age": 340,
    "file": "step_340.json",
    "sourceAge": 340.0,
-   "bytes": 28287,
-   "gzipBytes": 7358,
-   "landPoints": 2480,
-   "shelfPoints": 1417
+   "bytes": 28348,
+   "gzipBytes": 7384,
+   "landPoints": 2486,
+   "shelfPoints": 1420
   },
   {
    "age": 345,
    "file": "step_345.json",
    "sourceAge": 345.0,
-   "bytes": 75280,
-   "gzipBytes": 15995,
-   "landPoints": 6210,
-   "shelfPoints": 4691
+   "bytes": 75013,
+   "gzipBytes": 15978,
+   "landPoints": 6188,
+   "shelfPoints": 4670
   },
   {
    "age": 350,
    "file": "step_350.json",
    "sourceAge": 350.0,
-   "bytes": 85852,
-   "gzipBytes": 17818,
-   "landPoints": 7318,
-   "shelfPoints": 5024
+   "bytes": 85514,
+   "gzipBytes": 17754,
+   "landPoints": 7285,
+   "shelfPoints": 5003
   },
   {
    "age": 355,
    "file": "step_355.json",
    "sourceAge": 355.0,
-   "bytes": 85283,
-   "gzipBytes": 18458,
-   "landPoints": 7183,
-   "shelfPoints": 4990
+   "bytes": 85095,
+   "gzipBytes": 18427,
+   "landPoints": 7166,
+   "shelfPoints": 4979
   },
   {
    "age": 360,
    "file": "step_360.json",
    "sourceAge": 360.0,
-   "bytes": 51496,
-   "gzipBytes": 11757,
-   "landPoints": 4716,
-   "shelfPoints": 2871
+   "bytes": 51354,
+   "gzipBytes": 11753,
+   "landPoints": 4711,
+   "shelfPoints": 2850
   },
   {
    "age": 365,
    "file": "step_365.json",
    "sourceAge": 365.0,
-   "bytes": 143839,
-   "gzipBytes": 31293,
-   "landPoints": 7134,
-   "shelfPoints": 12800
+   "bytes": 143797,
+   "gzipBytes": 31311,
+   "landPoints": 7115,
+   "shelfPoints": 12803
   },
   {
    "age": 370,
    "file": "step_370.json",
    "sourceAge": 370.0,
-   "bytes": 221281,
-   "gzipBytes": 47353,
-   "landPoints": 9396,
-   "shelfPoints": 20364
+   "bytes": 221155,
+   "gzipBytes": 47412,
+   "landPoints": 9392,
+   "shelfPoints": 20344
   },
   {
    "age": 375,
    "file": "step_375.json",
    "sourceAge": 375.0,
-   "bytes": 226683,
-   "gzipBytes": 50476,
-   "landPoints": 9546,
-   "shelfPoints": 21052
+   "bytes": 226589,
+   "gzipBytes": 50538,
+   "landPoints": 9531,
+   "shelfPoints": 21045
   },
   {
    "age": 380,
    "file": "step_380.json",
    "sourceAge": 380.0,
-   "bytes": 227605,
-   "gzipBytes": 50479,
-   "landPoints": 7820,
-   "shelfPoints": 22644
+   "bytes": 227093,
+   "gzipBytes": 50274,
+   "landPoints": 7817,
+   "shelfPoints": 22580
   },
   {
    "age": 385,
    "file": "step_385.json",
    "sourceAge": 385.0,
-   "bytes": 195436,
-   "gzipBytes": 42319,
-   "landPoints": 12764,
-   "shelfPoints": 13979
+   "bytes": 194613,
+   "gzipBytes": 42192,
+   "landPoints": 12747,
+   "shelfPoints": 13888
   },
   {
    "age": 390,
    "file": "step_390.json",
    "sourceAge": 390.0,
-   "bytes": 165847,
-   "gzipBytes": 35571,
-   "landPoints": 11733,
-   "shelfPoints": 11036
+   "bytes": 165449,
+   "gzipBytes": 35454,
+   "landPoints": 11715,
+   "shelfPoints": 10997
   },
   {
    "age": 395,
    "file": "step_395.json",
    "sourceAge": 395.0,
-   "bytes": 130958,
-   "gzipBytes": 29303,
-   "landPoints": 8300,
-   "shelfPoints": 9899
+   "bytes": 130660,
+   "gzipBytes": 29230,
+   "landPoints": 8288,
+   "shelfPoints": 9871
   },
   {
    "age": 400,
    "file": "step_400.json",
    "sourceAge": 400.0,
-   "bytes": 102625,
-   "gzipBytes": 25020,
-   "landPoints": 5283,
-   "shelfPoints": 8621
+   "bytes": 101582,
+   "gzipBytes": 24786,
+   "landPoints": 5291,
+   "shelfPoints": 8486
   },
   {
    "age": 405,
    "file": "step_405.json",
    "sourceAge": 405.0,
-   "bytes": 115265,
-   "gzipBytes": 27135,
-   "landPoints": 5960,
-   "shelfPoints": 9716
+   "bytes": 114602,
+   "gzipBytes": 26990,
+   "landPoints": 5968,
+   "shelfPoints": 9644
   },
   {
    "age": 410,
    "file": "step_410.json",
    "sourceAge": 410.0,
-   "bytes": 132976,
-   "gzipBytes": 30121,
-   "landPoints": 8171,
-   "shelfPoints": 9958
+   "bytes": 132237,
+   "gzipBytes": 29978,
+   "landPoints": 8127,
+   "shelfPoints": 9914
   },
   {
    "age": 415,
    "file": "step_415.json",
    "sourceAge": 415.0,
-   "bytes": 131571,
-   "gzipBytes": 30274,
-   "landPoints": 6920,
-   "shelfPoints": 11121
+   "bytes": 131371,
+   "gzipBytes": 30238,
+   "landPoints": 6910,
+   "shelfPoints": 11096
   },
   {
    "age": 420,
    "file": "step_420.json",
    "sourceAge": 420.0,
-   "bytes": 168625,
-   "gzipBytes": 38858,
-   "landPoints": 8122,
-   "shelfPoints": 14778
+   "bytes": 168118,
+   "gzipBytes": 38720,
+   "landPoints": 8141,
+   "shelfPoints": 14697
   },
   {
    "age": 425,
    "file": "step_425.json",
    "sourceAge": 425.0,
-   "bytes": 228932,
-   "gzipBytes": 49274,
-   "landPoints": 9845,
-   "shelfPoints": 21247
+   "bytes": 227860,
+   "gzipBytes": 49018,
+   "landPoints": 9823,
+   "shelfPoints": 21147
   },
   {
    "age": 430,
    "file": "step_430.json",
    "sourceAge": 430.0,
-   "bytes": 219617,
-   "gzipBytes": 49940,
-   "landPoints": 7071,
-   "shelfPoints": 22748
+   "bytes": 219216,
+   "gzipBytes": 49895,
+   "landPoints": 7052,
+   "shelfPoints": 22723
   },
   {
    "age": 435,
    "file": "step_435.json",
    "sourceAge": 435.0,
-   "bytes": 147523,
-   "gzipBytes": 31846,
-   "landPoints": 11572,
-   "shelfPoints": 8683
+   "bytes": 147141,
+   "gzipBytes": 31690,
+   "landPoints": 11543,
+   "shelfPoints": 8664
   },
   {
    "age": 440,
    "file": "step_440.json",
    "sourceAge": 440.0,
-   "bytes": 60720,
-   "gzipBytes": 14361,
-   "landPoints": 3520,
-   "shelfPoints": 5064
+   "bytes": 60533,
+   "gzipBytes": 14349,
+   "landPoints": 3505,
+   "shelfPoints": 5052
   },
   {
    "age": 445,
    "file": "step_445.json",
    "sourceAge": 445.0,
-   "bytes": 85791,
-   "gzipBytes": 19674,
-   "landPoints": 4670,
-   "shelfPoints": 7364
+   "bytes": 85636,
+   "gzipBytes": 19690,
+   "landPoints": 4667,
+   "shelfPoints": 7345
   },
   {
    "age": 450,
    "file": "step_450.json",
    "sourceAge": 450.0,
-   "bytes": 122003,
-   "gzipBytes": 27108,
-   "landPoints": 8231,
-   "shelfPoints": 8552
+   "bytes": 121842,
+   "gzipBytes": 27084,
+   "landPoints": 8207,
+   "shelfPoints": 8551
   },
   {
    "age": 455,
    "file": "step_455.json",
    "sourceAge": 455.0,
-   "bytes": 138856,
-   "gzipBytes": 32248,
-   "landPoints": 8518,
-   "shelfPoints": 10662
+   "bytes": 138642,
+   "gzipBytes": 32208,
+   "landPoints": 8508,
+   "shelfPoints": 10637
   },
   {
    "age": 460,
    "file": "step_460.json",
    "sourceAge": 460.0,
-   "bytes": 166384,
-   "gzipBytes": 38474,
-   "landPoints": 9407,
-   "shelfPoints": 13365
+   "bytes": 166040,
+   "gzipBytes": 38449,
+   "landPoints": 9394,
+   "shelfPoints": 13325
   },
   {
    "age": 465,
    "file": "step_465.json",
    "sourceAge": 465.0,
-   "bytes": 173301,
-   "gzipBytes": 39455,
-   "landPoints": 9539,
-   "shelfPoints": 14255
+   "bytes": 172979,
+   "gzipBytes": 39444,
+   "landPoints": 9511,
+   "shelfPoints": 14234
   },
   {
    "age": 470,
    "file": "step_470.json",
    "sourceAge": 470.0,
-   "bytes": 156830,
-   "gzipBytes": 35619,
-   "landPoints": 8223,
-   "shelfPoints": 13386
+   "bytes": 156462,
+   "gzipBytes": 35533,
+   "landPoints": 8217,
+   "shelfPoints": 13341
   },
   {
    "age": 475,
    "file": "step_475.json",
    "sourceAge": 475.0,
-   "bytes": 167290,
-   "gzipBytes": 40196,
-   "landPoints": 9836,
-   "shelfPoints": 13234
+   "bytes": 167011,
+   "gzipBytes": 40121,
+   "landPoints": 9815,
+   "shelfPoints": 13223
   },
   {
    "age": 480,
    "file": "step_480.json",
    "sourceAge": 480.0,
-   "bytes": 186134,
-   "gzipBytes": 44722,
-   "landPoints": 10632,
-   "shelfPoints": 14901
+   "bytes": 185690,
+   "gzipBytes": 44642,
+   "landPoints": 10638,
+   "shelfPoints": 14827
   },
   {
    "age": 485,
    "file": "step_485.json",
    "sourceAge": 485.0,
-   "bytes": 103689,
-   "gzipBytes": 24928,
-   "landPoints": 7672,
-   "shelfPoints": 6683
+   "bytes": 103692,
+   "gzipBytes": 25030,
+   "landPoints": 7665,
+   "shelfPoints": 6686
   },
   {
    "age": 490,
    "file": "step_490.json",
    "sourceAge": 490.0,
-   "bytes": 92210,
-   "gzipBytes": 21343,
-   "landPoints": 6878,
+   "bytes": 92009,
+   "gzipBytes": 21333,
+   "landPoints": 6849,
    "shelfPoints": 5980
   },
   {
    "age": 495,
    "file": "step_495.json",
    "sourceAge": 495.0,
-   "bytes": 107459,
-   "gzipBytes": 25283,
-   "landPoints": 4696,
-   "shelfPoints": 10245
+   "bytes": 107242,
+   "gzipBytes": 25262,
+   "landPoints": 4676,
+   "shelfPoints": 10231
   },
   {
    "age": 500,
    "file": "step_500.json",
    "sourceAge": 500.0,
-   "bytes": 88363,
-   "gzipBytes": 20336,
-   "landPoints": 4182,
-   "shelfPoints": 8179
+   "bytes": 88086,
+   "gzipBytes": 20292,
+   "landPoints": 4167,
+   "shelfPoints": 8155
   },
   {
    "age": 505,
    "file": "step_505.json",
    "sourceAge": 505.0,
-   "bytes": 101299,
-   "gzipBytes": 22580,
-   "landPoints": 4495,
-   "shelfPoints": 9615
+   "bytes": 100988,
+   "gzipBytes": 22594,
+   "landPoints": 4491,
+   "shelfPoints": 9582
   },
   {
    "age": 510,
    "file": "step_510.json",
    "sourceAge": 510.0,
-   "bytes": 134644,
-   "gzipBytes": 29445,
-   "landPoints": 7907,
-   "shelfPoints": 10652
+   "bytes": 133753,
+   "gzipBytes": 29358,
+   "landPoints": 7798,
+   "shelfPoints": 10641
   },
   {
    "age": 515,
    "file": "step_515.json",
    "sourceAge": 515.0,
-   "bytes": 144558,
-   "gzipBytes": 33124,
-   "landPoints": 8134,
-   "shelfPoints": 11803
+   "bytes": 144281,
+   "gzipBytes": 33108,
+   "landPoints": 8127,
+   "shelfPoints": 11787
   },
   {
    "age": 520,
    "file": "step_520.json",
    "sourceAge": 520.0,
-   "bytes": 150866,
-   "gzipBytes": 34501,
-   "landPoints": 8563,
-   "shelfPoints": 12171
+   "bytes": 172894,
+   "gzipBytes": 39251,
+   "landPoints": 8543,
+   "shelfPoints": 15230
   },
   {
    "age": 525,
    "file": "step_525.json",
    "sourceAge": 525.0,
-   "bytes": 176627,
-   "gzipBytes": 38816,
-   "landPoints": 8194,
-   "shelfPoints": 15947
+   "bytes": 176162,
+   "gzipBytes": 38892,
+   "landPoints": 8230,
+   "shelfPoints": 15883
   },
   {
    "age": 530,
    "file": "step_530.json",
    "sourceAge": 530.0,
-   "bytes": 149414,
-   "gzipBytes": 32987,
-   "landPoints": 8408,
-   "shelfPoints": 12030
+   "bytes": 149052,
+   "gzipBytes": 32964,
+   "landPoints": 8432,
+   "shelfPoints": 11965
   },
   {
    "age": 535,
    "file": "step_535.json",
    "sourceAge": 535.0,
-   "bytes": 131272,
-   "gzipBytes": 30248,
-   "landPoints": 7314,
-   "shelfPoints": 10844
+   "bytes": 130622,
+   "gzipBytes": 30166,
+   "landPoints": 7251,
+   "shelfPoints": 10818
   },
   {
    "age": 540,
    "file": "step_540.json",
    "sourceAge": 540.0,
-   "bytes": 155592,
-   "gzipBytes": 35895,
-   "landPoints": 7741,
-   "shelfPoints": 13686
+   "bytes": 155454,
+   "gzipBytes": 35947,
+   "landPoints": 7731,
+   "shelfPoints": 13679
   }
  ]
 }
